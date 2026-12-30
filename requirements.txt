@@ -6,3 +6,6 @@ seaborn
 scikit-learn
 Pillow
 jupyter
+opendatasets
+opencv-python
+keras-tuner
