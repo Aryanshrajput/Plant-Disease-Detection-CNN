@@ -51,3 +51,25 @@ B.Tech Computer Science and Engineering Student
 
 ## 9. Disclaimer
 This project is developed for educational purposes.
+
+## 10. Model Performance
+
+The CNN model was trained for 5 epochs.
+
+### Training Results
+
+| Metric | Epoch 5 |
+|---|---:|
+| Training Accuracy | 94.18% |
+| Validation Accuracy | 85.00% |
+| Training Loss | 0.1910 |
+| Validation Loss | 0.4015 |
+
+### Observations
+
+- The model achieved 94.18% training accuracy.
+- Validation accuracy reached 85%.
+- The difference between training and validation accuracy suggests possible overfitting.
+- Further experimentation with data augmentation and regularization may improve generalization.
+
+**Note:** These are training and validation results, not independent test-set results.
